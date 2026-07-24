@@ -1,0 +1,10 @@
+# Use this file only for local testing with self-signed certificates.
+# Rename to default.conf if you do not have a domain yet.
+server {
+    listen 80;
+    server_name _;
+    location /api/ { proxy_pass http://backend:8000/api/; }
+    location /admin/ { proxy_pass http://backend:8000/admin/; }
+    location /static/ { alias /static/; }
+    location / { proxy_pass http://frontend:80/; }
+}

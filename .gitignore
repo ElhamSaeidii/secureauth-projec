@@ -1,0 +1,51 @@
+# Environment files
+.env
+.env.*
+!.env.example
+
+# Secrets and certificates
+nginx/certs/
+*.pem
+*.key
+*.crt
+*.p12
+*.pfx
+
+# Logs
+*.log
+logs/
+
+# Backup files
+*.backup
+*.backup-*
+*.bak
+*.old
+*~
+.git-old-*
+
+# Databases
+*.sqlite3
+*.db
+
+# Python / Django
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+venv/
+staticfiles/
+
+# Flutter / Dart
+frontend/.dart_tool/
+frontend/build/
+frontend/.flutter-plugins
+frontend/.flutter-plugins-dependencies
+.dart_tool/
+build/
+
+# Editors and operating system
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
+backend/accounts/views.py.resend-backup
